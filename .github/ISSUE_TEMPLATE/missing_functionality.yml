@@ -1,0 +1,68 @@
+name: Missing or Incomplete Functionality
+description: Report missing or incomplete functionality in TradieScribe
+title: "[Missing Functionality]: "
+labels: ["missing-functionality"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting missing or incomplete functionality in TradieScribe!
+        
+        Please fill out the sections below to help us understand the issue.
+  
+  - type: textarea
+    id: functionality-description
+    attributes:
+      label: What Functionality is Missing or Incomplete?
+      description: Describe what functionality is missing or incomplete
+      placeholder: A clear description of what's missing or incomplete
+    validations:
+      required: true
+  
+  - type: textarea
+    id: expected-behavior
+    attributes:
+      label: Expected Behavior
+      description: What did you expect to happen or be available?
+      placeholder: Describe what you expected
+    validations:
+      required: true
+  
+  - type: textarea
+    id: current-behavior
+    attributes:
+      label: Current Behavior
+      description: What currently happens or what is currently available?
+      placeholder: Describe the current situation
+    validations:
+      required: true
+  
+  - type: textarea
+    id: impact
+    attributes:
+      label: Impact
+      description: How does this missing or incomplete functionality affect your use of TradieScribe?
+      placeholder: Describe how this impacts your workflow or usage
+    validations:
+      required: false
+  
+  - type: textarea
+    id: steps-to-reproduce
+    attributes:
+      label: Steps to Reproduce (if applicable)
+      description: If this is about incomplete functionality, how can we see the issue?
+      placeholder: |
+        1. Go to '...'
+        2. Try to '...'
+        3. Notice that '...'
+    validations:
+      required: false
+  
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: Additional Context
+      description: Add any other context, screenshots, or examples
+      placeholder: Any additional information that might be helpful
+    validations:
+      required: false

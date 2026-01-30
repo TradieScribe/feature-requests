@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 Discussions
+    url: https://github.com/TradieScribe/feature-requests/discussions
+    about: Have an idea you'd like to discuss before opening an issue? Start a discussion!
